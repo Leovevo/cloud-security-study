@@ -43,6 +43,8 @@
 | 글 | 작성일 | 원본 |
 |---|---|---|
 | [1주차-클라우드는 안전한데 왜 사고가 날까?](04-cloud-security/01-why-cloud-incidents-happen.md) | 2026-10-11 | [velog](https://velog.io/@xjoker7272/1%EC%A3%BC%EC%B0%A8-%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C%EB%8A%94-%EC%95%88%EC%A0%84%ED%95%9C%EB%8D%B0-%EC%99%9C-%EC%82%AC%EA%B3%A0%EA%B0%80-%EB%82%A0%EA%B9%8C) |
+| [7주차-Firewall, DoS·DDoS, IDS·IPS의 특징과 차이점](04-cloud-security/02-firewall-ddos-ids-ips.md) | 2026-12-13 | [velog](https://velog.io/@xjoker7272/Firewall-DoSDDoS-IDSIPS%EC%9D%98-%ED%8A%B9%EC%A7%95%EA%B3%BC-%EC%B0%A8%EC%9D%B4%EC%A0%90) |
+| [8주차— 악성코드 유형별 특징, 정탐·오탐·미탐, 실제 사고와 대응방안](04-cloud-security/03-malware-types-and-response.md) | 2026-12-15 | [velog](https://velog.io/@xjoker7272/8%EC%A3%BC%EC%B0%A8-%EC%95%85%EC%84%B1%EC%BD%94%EB%93%9C-%EC%9C%A0%ED%98%95%EB%B3%84-%ED%8A%B9%EC%A7%95-%EC%A0%95%ED%83%90%EC%98%A4%ED%83%90%EB%AF%B8%ED%83%90-%EC%8B%A4%EC%A0%9C-%EC%82%AC%EA%B3%A0%EC%99%80-%EB%8C%80%EC%9D%91%EB%B0%A9%EC%95%88) |
 
 ### 프로그래밍 기초 (`05-programming/`)
 
@@ -65,12 +67,12 @@
 
 ## 최근 추가한 글
 
+- [8주차— 악성코드 유형별 특징, 정탐·오탐·미탐, 실제 사고와 대응방안](04-cloud-security/03-malware-types-and-response.md) — 2026-12-15
+- [7주차-Firewall, DoS·DDoS, IDS·IPS의 특징과 차이점](04-cloud-security/02-firewall-ddos-ids-ips.md) — 2026-12-13
 - [6주차 — SSH, Telnet, HTTP, HTTPS, DNS의 특징과 차이점](01-network/05-ssh-telnet-http-https-dns.md) — 2026-11-22
 - [5주차-[Network] 계층별 프로토콜의 특징과 차이점 — FTP, SMTP, POP3, IMAP, ICMP](01-network/04-protocols-by-layer.md) — 2026-11-17
 - [4주차-OSI 1~4계층 네트워크 장비 총정리 — 허브, 스위치, 라우터, 로드밸런서](01-network/03-network-devices.md) — 2026-11-15
-- [3주차-TCP와 UDP의 특징 및 차이점 — 헤더 구조부터 통신 원리까지](01-network/02-tcp-vs-udp.md) — 2026-11-05
-- [2주차- OSI 7 Layer](01-network/01-osi-7-layers.md) — 2026-10-25
 
 ---
 
-총 18편 · 최종 갱신 2026-11-23
+총 20편 · 최종 갱신 2026-12-15
