@@ -1,10 +1,10 @@
 {
   "source": "https://velog.io/@xjoker7272",
   "target_repo": "cloud-security-study",
-  "migrated_at": "2026-12-15T00:27:50.736Z",
-  "discovered": 20,
-  "extracted": 20,
-  "markdown_files": 20,
+  "migrated_at": "2026-12-21T14:40:08.797Z",
+  "discovered": 21,
+  "extracted": 21,
+  "markdown_files": 21,
   "duplicates": 0,
   "missing": 0,
   "images": {
@@ -152,6 +152,18 @@
       "category": "클라우드 보안",
       "file_path": "04-cloud-security/03-malware-types-and-response.md",
       "body_chars": 9300,
+      "image_count": 0
+    },
+    {
+      "title": "9주차 — 보안관제(SOC)의 업무 절차와 실무 도구 총정리",
+      "url_slug": "9주차-보안관제SOC의-업무-절차와-실무-도구-총정리",
+      "original_url": "https://velog.io/@xjoker7272/9%EC%A3%BC%EC%B0%A8-%EB%B3%B4%EC%95%88%EA%B4%80%EC%A0%9CSOC%EC%9D%98-%EC%97%85%EB%AC%B4-%EC%A0%88%EC%B0%A8%EC%99%80-%EC%8B%A4%EB%AC%B4-%EB%8F%84%EA%B5%AC-%EC%B4%9D%EC%A0%95%EB%A6%AC",
+      "released_at": "2026-12-21T14:26:34.230Z",
+      "updated_at": "2026-12-21T14:26:34.230Z",
+      "tags": [],
+      "category": "클라우드 보안",
+      "file_path": "04-cloud-security/04-soc-workflow-and-tools.md",
+      "body_chars": 5042,
       "image_count": 0
     },
     {
