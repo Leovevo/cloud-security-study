@@ -1,10 +1,10 @@
 {
   "source": "https://velog.io/@xjoker7272",
   "target_repo": "cloud-security-study",
-  "migrated_at": "2026-12-21T14:40:08.797Z",
-  "discovered": 21,
-  "extracted": 21,
-  "markdown_files": 21,
+  "migrated_at": "2027-01-01T02:30:38.875Z",
+  "discovered": 22,
+  "extracted": 22,
+  "markdown_files": 22,
   "duplicates": 0,
   "missing": 0,
   "images": {
@@ -164,6 +164,18 @@
       "category": "클라우드 보안",
       "file_path": "04-cloud-security/04-soc-workflow-and-tools.md",
       "body_chars": 5042,
+      "image_count": 0
+    },
+    {
+      "title": "[10주차] VirusTotal 완전 정리 — File·URL·Search와 실무 분석 방법",
+      "url_slug": "10주차-VirusTotal-완전-정리-FileURLSearch와-실무-분석-방법",
+      "original_url": "https://velog.io/@xjoker7272/10%EC%A3%BC%EC%B0%A8-VirusTotal-%EC%99%84%EC%A0%84-%EC%A0%95%EB%A6%AC-FileURLSearch%EC%99%80-%EC%8B%A4%EB%AC%B4-%EB%B6%84%EC%84%9D-%EB%B0%A9%EB%B2%95",
+      "released_at": "2027-01-01T02:29:05.436Z",
+      "updated_at": "2027-01-01T02:29:05.436Z",
+      "tags": [],
+      "category": "클라우드 보안",
+      "file_path": "04-cloud-security/05-virustotal-analysis.md",
+      "body_chars": 5133,
       "image_count": 0
     },
     {
