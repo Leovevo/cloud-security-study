@@ -1,7 +1,7 @@
 # cloud-security-study
 
-클라우드 보안 엔지니어를 목표로 공부한 내용을 정리한 저장소입니다.
-원본 글은 [velog.io/@xjoker7272](https://velog.io/@xjoker7272) 에 작성했고, 이곳으로 옮겨 왔습니다.
+클라우드 보안 엔지니어를 목표로 공부한 내용을 정리한 저장소
+원본 글은 [velog.io/@xjoker7272](https://velog.io/@xjoker7272) 에 작성했고, 이곳으로 옮김.
 
 ## 학습 목적
 
