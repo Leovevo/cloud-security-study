@@ -46,6 +46,7 @@
 | [7주차 — Firewall, DoS·DDoS, IDS·IPS의 특징과 차이점](04-cloud-security/02-firewall-ddos-ids-ips.md) | 2026-12-13 | [velog](https://velog.io/@xjoker7272/Firewall-DoSDDoS-IDSIPS%EC%9D%98-%ED%8A%B9%EC%A7%95%EA%B3%BC-%EC%B0%A8%EC%9D%B4%EC%A0%90) |
 | [8주차— 악성코드 유형별 특징, 정탐·오탐·미탐, 실제 사고와 대응방안](04-cloud-security/03-malware-types-and-response.md) | 2026-12-15 | [velog](https://velog.io/@xjoker7272/8%EC%A3%BC%EC%B0%A8-%EC%95%85%EC%84%B1%EC%BD%94%EB%93%9C-%EC%9C%A0%ED%98%95%EB%B3%84-%ED%8A%B9%EC%A7%95-%EC%A0%95%ED%83%90%EC%98%A4%ED%83%90%EB%AF%B8%ED%83%90-%EC%8B%A4%EC%A0%9C-%EC%82%AC%EA%B3%A0%EC%99%80-%EB%8C%80%EC%9D%91%EB%B0%A9%EC%95%88) |
 | [9주차 — 보안관제(SOC)의 업무 절차와 실무 도구 총정리](04-cloud-security/04-soc-workflow-and-tools.md) | 2026-12-21 | [velog](https://velog.io/@xjoker7272/9%EC%A3%BC%EC%B0%A8-%EB%B3%B4%EC%95%88%EA%B4%80%EC%A0%9CSOC%EC%9D%98-%EC%97%85%EB%AC%B4-%EC%A0%88%EC%B0%A8%EC%99%80-%EC%8B%A4%EB%AC%B4-%EB%8F%84%EA%B5%AC-%EC%B4%9D%EC%A0%95%EB%A6%AC) |
+| [[10주차] VirusTotal 완전 정리 — File·URL·Search와 실무 분석 방법](04-cloud-security/05-virustotal-analysis.md) | 2027-01-01 | [velog](https://velog.io/@xjoker7272/10%EC%A3%BC%EC%B0%A8-VirusTotal-%EC%99%84%EC%A0%84-%EC%A0%95%EB%A6%AC-FileURLSearch%EC%99%80-%EC%8B%A4%EB%AC%B4-%EB%B6%84%EC%84%9D-%EB%B0%A9%EB%B2%95) |
 
 ### 프로그래밍 기초 (`05-programming/`)
 
@@ -68,12 +69,12 @@
 
 ## 최근 추가한 글
 
+- [[10주차] VirusTotal 완전 정리 — File·URL·Search와 실무 분석 방법](04-cloud-security/05-virustotal-analysis.md) — 2027-01-01
 - [9주차 — 보안관제(SOC)의 업무 절차와 실무 도구 총정리](04-cloud-security/04-soc-workflow-and-tools.md) — 2026-12-21
 - [8주차— 악성코드 유형별 특징, 정탐·오탐·미탐, 실제 사고와 대응방안](04-cloud-security/03-malware-types-and-response.md) — 2026-12-15
 - [7주차 — Firewall, DoS·DDoS, IDS·IPS의 특징과 차이점](04-cloud-security/02-firewall-ddos-ids-ips.md) — 2026-12-13
 - [6주차 — SSH, Telnet, HTTP, HTTPS, DNS의 특징과 차이점](01-network/05-ssh-telnet-http-https-dns.md) — 2026-11-22
-- [5주차-[Network] 계층별 프로토콜의 특징과 차이점 — FTP, SMTP, POP3, IMAP, ICMP](01-network/04-protocols-by-layer.md) — 2026-11-17
 
 ---
 
-총 21편 · 최종 갱신 2026-12-21
+총 22편 · 최종 갱신 2027-01-01
